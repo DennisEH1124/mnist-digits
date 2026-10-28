@@ -24,9 +24,9 @@ Seems fairly accurate with no modification (assuming image source is properly cr
 
 ## What I would do next
 1. Expand solution to maintain accuracy, even when image is not properly cropped.
-2. Expand solution beyond single digits.
-2a. Characters (e.g. a, b, c)
-2b. Multiple numbers (e.g. 11, 217, 384)
-2c. Multiple numbers and characters (e.g. 568B, h4x0r) - could be ALPR
-2d. Special characters (e.g. @, ., ,) - could be full OCR solution
+1. Expand solution beyond single digits.
+    1. Characters (e.g. a, b, c)
+    1. Multiple numbers (e.g. 11, 217, 384)
+    1. Multiple numbers and characters (e.g. 568B, h4x0r) - could be ALPR
+    1. Special characters (e.g. @, ., ,) - could be full OCR solution
 
