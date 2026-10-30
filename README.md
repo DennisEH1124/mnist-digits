@@ -8,6 +8,8 @@ Tools used: Python, TensorFlow, Keras, CNN, NumPy, Matplotlib
 Data source: MNIST handwritten digit dataset 
 Core concept: Image classification, convolutional neural networks, model training, and accuracy evaluation 
 
+Idea from: https://skillifysolutions.com/blogs/artificial-intelligence/best-ai-project-ideas-for-students/
+
 ## Product hypothesis
 Claude code generated solution. 
 ## Demo
